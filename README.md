@@ -78,10 +78,10 @@ module| Euclidean 		// module itself
 							
 	while| b!= 0
 		if| a > b
-			a: a - b
-		else|
-			b: b - a
-		|else
+			    a: a - b
+		    else|
+			    b: b - a
+		    |else
     	|if
 	|while
 
@@ -135,10 +135,10 @@ The `Euclidean` example shows a simple `if|`/`else|` block.
 
 ```GRAIL
 if| a > b
-    a: a - b
-else|
-    b: b - a
-|else
+        a: a - b
+    else|
+        b: b - a
+    |else
 |if
 ```
 
@@ -282,10 +282,10 @@ module| Euclidean
 
             while| b!=0
                if| a > b
-                   a: a - b
-                else|
-                   b: b - a
-                |else
+                        a: a - b
+                    else|
+                        b: b - a
+                    |else
                 |if
             |while
 
@@ -439,4 +439,5 @@ for **different operators**: + and \*
 
 * **GRAIL** language has its roots in **SGML** and  **HTML** markup languages and **C++** and **Pascal** programming languages
 * Semitagged keywords `while|` from **HTML**, variable declaration `int i` and generics from **C++**, and assignment operator `a: b (a:= b)` from **Pascal**
+
 
